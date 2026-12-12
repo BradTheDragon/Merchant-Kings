@@ -78,7 +78,7 @@ func start_game():
 	sector = 0
 	sector_mortgages = [0, 700, 1200, 1700, 2200]
 	current_mortgage = 0
-	credits = 10000
+	credits = 350
 	cargo = 0
 	play_state = PlayState.DOCKED
 	upgrades = []
